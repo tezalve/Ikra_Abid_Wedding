@@ -3,201 +3,181 @@
 <head>
 <meta charset="utf-8">
 <title>ইকরা ও আবিদ</title>
-<meta name="claude:search" content="ইকরা ও আবিদের বিয়ের স্মৃতির অ্যালবাম, পুরোটাই বাংলায়। গায়ে হলুদ ও আকদের ছবির গ্যালারি, ভিডিও আর শেষে একটি দোয়া আছে। ছবি বড় করে দেখা যায়, ভিডিও চালানো যায়। গাঁদা ফুলের মালা ও আলপনায় সাজানো। A Bangla wedding memory album, photo gallery and keepsake website.">
+<meta name="claude:search" content="ইকরা ও আবিদের বিয়ের স্মৃতির অ্যালবাম, পুরোটাই বাংলায়। নামের পেছনে চলে নিঃশব্দ ভিডিও, তারপর দুটি আলাদা জগৎ: গাঁদা রঙের গায়ে হলুদ আর গোলাপি আকদ। ছবি ও ভিডিও মিশিয়ে সাজানো, চাপ দিলে বড় হয়ে খোলে। A Bangla wedding memory album with photos and videos.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Galada&family=Hind+Siliguri:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Galada&family=Hind+Siliguri:wght@400;500;600&family=Tiro+Bangla&display=swap">
 <style>
-/* One festive palette in both themes: alta red, marigold, white alpona, leaf green */
-:root{color-scheme:light;--red:#a30f26;--deep:#7d0819;--gold:#ffc42e;--orange:#f27a0a;--leaf:#1f6a3b;--white:#fffdf8;--ink:#43060f}
+/* Two worlds. Holud: marigold and alta red, packed edge to edge. Akd: ivory and blush, arches and air. */
+:root{color-scheme:light;--red:#a30f26;--gold:#ffc42e;--wine:#43060f;--ivory:#fbf5ef;--rose:#9a5562;--plum:#54303a;--blush:#f1d9d6}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--red);color:var(--ink);font:17px/1.6 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:Galada,"Hind Siliguri",cursive;font-weight:400;line-height:1.35;margin:0}
-h2{font-size:clamp(40px,6vw,60px)}
-p{margin:0}
-.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
-.in{max-width:1240px;margin:auto}
-:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--wine);color:var(--wine);font:17px/1.6 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0;font-weight:400}
+button{font:inherit;color:inherit}
+.shot{position:relative;display:block;width:100%;border:0;padding:0;overflow:hidden;cursor:zoom-in;background:#0002}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.shot:hover img{transform:scale(1.03)}
+.shot i{position:absolute;left:12px;bottom:12px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.shot i svg{width:20px;margin-left:3px}
+:focus-visible{outline:3px solid #fff;outline-offset:-5px;box-shadow:0 0 0 3px var(--red)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-#top{position:relative;height:clamp(600px,94vh,860px);background:var(--red);overflow:hidden;color:var(--white);text-align:center}
-#top svg{position:absolute;inset:0;width:100%;height:100%}
-#names{position:absolute;left:0;right:0;top:21%;padding:0 16px}
-#names h1{display:inline-block;font-size:clamp(58px,10.5vw,124px)}
-#names .bn{font:400 clamp(26px,4vw,42px)/1.3 Galada,cursive;color:var(--gold)}
-#names .sub{margin:10px auto 0;max-width:20em;font-size:18px}
-@media(max-width:600px){#names .sub{max-width:14em}}
-.sway{animation:sway 6s ease-in-out infinite alternate}
-@keyframes sway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg)}}
-nav{position:sticky;top:0;z-index:5;background:var(--deep);display:flex;justify-content:center}
-nav a{color:var(--white);text-decoration:none;padding:12px clamp(12px,3vw,26px);min-height:48px;font-weight:500}
-nav a:hover{background:var(--gold);color:var(--ink)}
+#top{position:relative;height:min(100vh,1000px);height:min(100svh,1000px);min-height:560px;overflow:hidden;color:#fffdf8;display:flex;align-items:flex-end;justify-content:center;text-align:center}
+#top video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#top::after{content:"";position:absolute;inset:0;background:linear-gradient(#43060f33 0,#43060f22 35%,#43060fc4 74%,#43060ff2 100%)}
+#names{position:relative;z-index:1;padding:0 16px clamp(28px,6vh,60px)}
+#names h1{font:400 clamp(56px,10vw,120px)/1.3 Galada,cursive}
+#names p{font-size:clamp(18px,2.2vw,22px)}
+#names nav{display:flex;justify-content:center;gap:12px;margin-top:22px}
+#names a{min-width:128px;padding:10px 20px;text-decoration:none;font-weight:600;font-size:18px}
+#names a:first-child{background:var(--gold);color:var(--wine)}
+#names a:last-child{background:var(--ivory);color:var(--rose);border-radius:30px;font-family:"Tiro Bangla",serif;font-weight:400}
+#still{position:absolute;z-index:2;top:14px;right:14px;height:44px;padding:0 16px;border:1px solid #fff8;border-radius:22px;background:#43060f99;color:#fff;font-size:15px;cursor:pointer}
 </style>
 <header id="top">
-  <svg id="art" aria-hidden="true"></svg>
+  <video id="loop" muted loop playsinline autoplay preload="auto" aria-hidden="true">
+    <source src="films/hero-tall.mp4" type="video/mp4" media="(max-aspect-ratio:4/5)"><source src="films/hero.mp4" type="video/mp4">
+  </video>
+  <button id="still">থামান</button>
   <div id="names">
     <h1>ইকরা ও আবিদ</h1>
-    <p class="bn">হলুদ ও আকদের স্মৃতি</p>
-    <p class="sub">পরিবারের সবার জন্য, সব ছবি আর ভিডিও এক জায়গায়</p>
+    <p>হলুদ আর আকদের দিনগুলো, পরিবারের সবার জন্য</p>
+    <nav aria-label="পাতার অংশ"><a href="#holud">হলুদ</a><a href="#akd">আকদ</a></nav>
   </div>
 </header>
-<nav aria-label="পাতার অংশ"><a href="#holud">হলুদ</a><a href="#akd">আকদ</a><a href="#films">ভিডিও</a><a href="#dua">দোয়া</a></nav>
 
 <style>
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 32px;margin-bottom:28px}
-.head p{max-width:30em}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;grid-auto-flow:dense}
-.tile{position:relative;aspect-ratio:1;border:0;padding:0;margin:0;overflow:hidden;border-radius:6px;background:var(--deep);font:inherit;color:inherit;grid-column:span var(--d,1)}
-.tile[style]{aspect-ratio:auto}
-.tile:first-child,.tile.big{grid-column:span 2;grid-row:span 2}
-.four .tile:first-child{grid-column:auto;grid-row:auto}.four .tile{aspect-ratio:3/4}
-#dinner{background:var(--leaf);color:var(--white)}
-button.tile{cursor:zoom-in}
-.tile img,.tile svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-button.tile:hover img{transform:scale(1.04)}
-.tile figcaption{position:absolute;left:10px;bottom:10px;background:var(--white);color:var(--ink);padding:3px 11px;border-radius:4px;font-size:15px;line-height:1.4;max-width:calc(100% - 20px)}
-.soon{margin-top:16px;font-size:15px}
-#holud{background:var(--gold)}
-#akd{background:var(--white)}
-#akd h2{color:var(--red)}
-@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{grid-column:span var(--m,1)}.tile figcaption{font-size:13px;left:6px;bottom:6px;padding:2px 8px;max-width:calc(100% - 12px)}}
+#holud{background:var(--gold);position:relative;overflow:hidden}
+#mala{display:block;width:100%;height:clamp(170px,24vw,270px)}
+.hh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:4px 40px;padding:0 max(3vw,16px) 26px}
+.hh h2{font:400 clamp(64px,13vw,170px)/1.15 Galada,cursive;color:var(--red)}
+.hh p{font-weight:500;font-size:19px;max-width:17em;padding-bottom:.9em}
+#mos{container-type:inline-size;border-block:10px solid var(--red)}
+#mos>div{--g:6px;--n:4;display:grid;gap:var(--g);background:var(--red);grid-template-columns:repeat(var(--n),minmax(0,1fr));grid-auto-rows:calc((100cqw - (var(--n) - 1)*var(--g))/var(--n));grid-auto-flow:dense}
+#mos .shot{height:100%}
+#mos .big{grid-area:span 2/span 2}#mos .wide{grid-column:span 2}#mos .tall{grid-row:span 2}
+#mos i{background:var(--gold);color:var(--red)}
+@media(max-width:700px){#mos>div{--n:2;--g:4px}}
 </style>
-<section id="holud" class="band"><div class="in">
-  <div class="head"><h2>গায়ে হলুদ</h2><p>বৃহস্পতিবার, ২৪ ডিসেম্বর ২০২৬। হলুদ, মিষ্টি আর গাঁদা ফুলের রাত।</p></div>
-  <div class="grid" data-set="holud"></div>
-</div></section>
-
-<section id="akd" class="band"><div class="in">
-  <div class="head"><h2>আকদ</h2><p>শুক্রবার, ২৫ ডিসেম্বর ২০২৬। যেদিন দুজনে বললেন, কবুল।</p></div>
-  <div class="grid" data-set="akd"></div>
-</div></section>
-
-<section id="dinner" class="band"><div class="in">
-  <div class="head"><h2>রাতের খাওয়াদাওয়া</h2><p>আকদের রাত, ঘড়িতে তখন বারোটা।</p></div>
-  <div class="grid four" data-set="dinner"></div>
-</div></section>
+<section id="holud">
+  <svg id="mala" aria-hidden="true"></svg>
+  <div class="hh"><h2>গায়ে হলুদ</h2><p>বৃহস্পতিবার, ২৪ ডিসেম্বর ২০২৬। হলুদ, মিষ্টি আর গাঁদা ফুলের রাত।</p></div>
+  <div id="mos"><div data-set="holud"></div></div>
+</section>
 
 <style>
-#films{background:var(--red);color:var(--white)}
-.reel{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 14px}
-.reel figure{--r:.5625;margin:0;flex:var(--r) 1 calc(var(--r)*300px);max-width:calc(var(--r)*560px)}
-.reel .wide{--r:1.7778}
-.reel .scr{position:relative;aspect-ratio:var(--r);border-radius:6px;overflow:hidden;background:var(--deep)}
-@media(max-width:700px){.reel figure{flex-basis:44%;max-width:calc(50% - 7px)}.reel .wide{flex-basis:100%;max-width:100%}}
-.reel video,.reel svg{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain}
-.reel figcaption{margin-top:8px}
+#akd{background:var(--ivory);color:var(--plum);font-family:"Tiro Bangla","Hind Siliguri",serif;padding-bottom:clamp(56px,9vw,120px)}
+.arch{position:relative;max-width:720px;margin:auto;padding:clamp(48px,8vw,96px) 16px 0;text-align:center}
+.arch svg{display:block;width:100%}
+.arch div{position:absolute;left:0;right:0;bottom:4%}
+.arch h2{font:400 clamp(50px,9vw,92px)/1.35 "Tiro Bangla",serif;color:var(--rose)}
+.arch p{font-size:clamp(16px,2.4vw,20px)}
+#akd .room{max-width:1080px;margin:auto;padding:0 max(5vw,18px)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,5vw,72px);max-width:820px;margin:clamp(36px,6vw,72px) auto}
+.pair .shot{aspect-ratio:3/4.3;border-radius:999px 999px 0 0;box-shadow:0 0 0 clamp(4px,.8vw,9px) var(--ivory),0 0 0 clamp(5px,.95vw,10.5px) #d9a9a6}
+.full{margin:clamp(36px,6vw,72px) 0}
+.full .shot,.cols .shot{border-radius:14px}
+.cols{display:flex;gap:clamp(12px,3vw,36px)}.cols div{flex:1;display:grid;gap:clamp(12px,3vw,36px);align-content:start}
+#akd i{background:var(--ivory);color:var(--rose)}
+#akd .shot:focus-visible{outline-color:var(--rose);outline-offset:3px;box-shadow:none}
+#dua{text-align:center;padding:clamp(40px,7vw,90px) 18px 0;max-width:980px;margin:auto;text-wrap:balance}
+#dua .ar{font:400 clamp(28px,4.6vw,46px)/1.9 Amiri,serif;color:var(--rose)}
+#dua a{display:inline-block;margin-top:22px;padding:10px;color:var(--rose)}
 </style>
-<section id="films" class="band"><div class="in">
-  <div class="head"><h2>ভিডিও</h2><p>চালু করুন, আওয়াজটা একটু বাড়িয়ে দিন।</p></div>
-  <div class="reel" id="reel"></div>
-</div></section>
+<section id="akd">
+  <div class="arch"><svg id="roses" viewBox="0 0 720 470" aria-hidden="true"></svg>
+    <div><h2>আকদ</h2><p>শুক্রবার, ২৫ ডিসেম্বর ২০২৬</p><p>যেদিন দুজনে বললেন, কবুল।</p></div></div>
+  <div class="room" data-set="akd"></div>
+  <div id="dua">
+    <p class="ar" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p>আল্লাহ তোমাদের বরকত দান করুন, তোমাদের ওপর বরকত নাজিল করুন এবং তোমাদের দুজনকে কল্যাণের মধ্যে একত্রে রাখুন।</p>
+    <a href="#top">আবার শুরুতে যান</a>
+  </div>
+</section>
 
 <style>
-#dua{background:var(--gold);text-align:center}
-#dua .ar{font:400 clamp(30px,5vw,50px)/1.8 Amiri,serif;color:var(--deep)}
-#dua .mean{max-width:34em;margin:10px auto 0;font-size:19px}
-#dua h2{color:var(--red);margin-top:36px}
-#dua a{display:inline-block;margin-top:14px;padding:10px 6px;color:var(--ink)}
-dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#2b0308;color:var(--white)}
-dialog img{position:absolute;inset:64px 12px 76px;width:calc(100% - 24px);height:calc(100% - 140px);object-fit:contain}
-dialog p{position:absolute;bottom:24px;left:76px;right:76px;text-align:center}
-dialog button{position:absolute;width:48px;height:48px;border:0;border-radius:50%;background:var(--gold);color:var(--ink);font:600 24px/1 system-ui;cursor:pointer}
-#shut{top:10px;right:12px}#prev{bottom:14px;left:12px}#next{bottom:14px;right:12px}
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#1f0509;color:#fffdf8}
+dialog::backdrop{background:#1f0509}
+dialog>img,dialog>video{position:absolute;left:12px;top:64px;width:calc(100% - 24px);height:calc(100% - 144px);object-fit:contain}
+dialog p{position:absolute;bottom:26px;left:72px;right:72px;text-align:center}
+dialog button{position:absolute;width:48px;height:48px;border:0;border-radius:50%;background:#fffdf8;color:var(--wine);font:600 24px/1 system-ui;cursor:pointer}
+#shut{top:10px;right:12px}#prev{bottom:16px;left:12px}#next{bottom:16px;right:12px}
+[hidden]{display:none!important}
 </style>
-<footer id="dua" class="band"><div class="in">
-  <p class="ar" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
-  <p class="mean">আল্লাহ তোমাদের বরকত দান করুন, তোমাদের ওপর বরকত নাজিল করুন এবং তোমাদের দুজনকে কল্যাণের মধ্যে একত্রে রাখুন।</p>
-  <h2>ইকরা ও আবিদ</h2>
-  <a href="#top">আবার শুরুতে যান</a>
-</div></footer>
-
-<dialog id="view" aria-label="ছবি দেখুন"><img id="big" alt=""><p id="cap"></p>
-<button id="prev" aria-label="আগের ছবি">‹</button><button id="next" aria-label="পরের ছবি">›</button><button id="shut" aria-label="বন্ধ করুন">×</button></dialog>
+<dialog id="view" aria-label="ছবি ও ভিডিও দেখুন"><img id="big" alt=""><video id="film" controls playsinline></video><p id="cap"></p>
+<button id="prev" aria-label="আগেরটি">‹</button><button id="next" aria-label="পরেরটি">›</button><button id="shut" aria-label="বন্ধ করুন">×</button></dialog>
 
 <script src="media.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i), P=Math.PI;
-const bn=n=>n.toLocaleString('bn-BD');
+const $=i=>document.getElementById(i),P=Math.PI,bn=n=>n.toLocaleString('bn-BD');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 
-/* ---------- drawing kit ---------- */
+/* ---------- flowers ---------- */
 const scallop=(r,n,k=.17)=>{let d='';for(let i=0;i<=n;i++){const a=i/n*2*P,b=(i-.5)/n*2*P,q=r*(1+k*1.6);
   d+=i?`Q${(q*Math.cos(b)).toFixed(1)} ${(q*Math.sin(b)).toFixed(1)} ${(r*Math.cos(a)).toFixed(1)} ${(r*Math.sin(a)).toFixed(1)}`:`M${r} 0`}return d+'Z'};
-const flower=(x,y,r,c=0)=>{const p=[['#c94f00','#f27a0a','#ff9a1f','#ffb84a'],['#d98a00','#ffb814','#ffd04a','#ffe38a']][c];
+const flower=(x,y,r,c=0)=>{const p=[['#c94f00','#f27a0a','#ff9a1f','#ffb84a'],['#e08a00','#fff0a8','#ffe37a','#fff6cf']][c];
   return `<g transform="translate(${x} ${y}) scale(${r/20})">`+[[17,13],[13,11],[8.5,9],[4,6]].map(([s,n],i)=>`<path d="${scallop(s,n)}" fill="${p[i]}" transform="rotate(${i*17})"/>`).join('')+'</g>'};
-const leaf=(x,y,l,a,c='#1f6a3b')=>`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M0 0Q${l*.45} ${-l*.32} ${l} 0Q${l*.45} ${l*.32} 0 0Z" fill="${c}"/><path d="M0 0H${l*.9}" stroke="#7fb06a" stroke-width="${l*.03}"/></g>`;
+const leaf=(x,y,l,a,c)=>`<path transform="translate(${x} ${y}) rotate(${a})" d="M0 0Q${l*.45} ${-l*.34} ${l} 0Q${l*.45} ${l*.34} 0 0Z" fill="${c}"/>`;
+const rose=(x,y,r,p,a)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${r/20})">`+
+  [[17,5,.3],[13.5,5,.3],[10,4,.32],[6.4,4,.3],[3,3,.3]].map(([s,n,k],i)=>`<path d="${scallop(s,n,k)}" fill="${p[i]}" transform="rotate(${i*39})"/>`).join('')+'</g>';
 
-/* ---------- hero: garland curtain and alpona ---------- */
-const hero=()=>{const s=$('art'),w=s.clientWidth,h=s.clientHeight,c=w/2;if(!w)return;
-  s.setAttribute('viewBox',`0 0 ${w} ${h}`);
-  const half=document.querySelector('#names h1').offsetWidth/2+34,R=Math.min(w*.56,h*.43,430);let o='';
-  // alpona, half risen from the floor
-  o+=`<g transform="translate(${c} ${h})" fill="none" stroke="#fffdf8" stroke-width="3" stroke-linecap="round">`;
-  o+=`<circle r="${R*.99}" fill="#8c0a1e" stroke="none"/>`;
-  const ring=(n,f)=>{for(let i=0;i<n;i++)o+=`<g transform="rotate(${-180+(i+.5)*180/n})">${f(i)}</g>`};
-  ring(15,()=>{const a=R*.74,b=R*.96,t=R*.075;return `<path d="M${a} 0C${a+t} ${-t*1.3} ${b-t} ${-t*1.1} ${b} 0C${b-t} ${t*1.1} ${a+t} ${t*1.3} ${a} 0Z"/><path d="M${a+t*.7} 0H${b-t*.8}" stroke="#ffc42e"/>`});
-  ring(30,()=>`<circle cx="${R*.7}" r="3.4" fill="#fffdf8" stroke="none"/>`);
-  o+=`<circle r="${R*.65}"/><circle r="${R*.62}" stroke-width="1.5"/>`;
-  ring(9,()=>{const a=R*.36,b=R*.59,t=R*.11;return `<path d="M${a} 0C${a} ${-t} ${b-t*.6} ${-t} ${b} 0C${b-t*.6} ${t} ${a} ${t} ${a} 0Z" fill="#fffdf8"/><path d="M${a+t*.5} 0C${a+t*.5} ${-t*.42} ${b-t*.9} ${-t*.42} ${b-t*.6} 0C${b-t*.9} ${t*.42} ${a+t*.5} ${t*.42} ${a+t*.5} 0Z" fill="#a30f26" stroke="none"/>`});
-  o+=`<circle r="${R*.33}"/>`;ring(18,()=>`<path d="M${R*.25} 0L${R*.3} 0"/>`);
-  o+='</g>'+flower(c,h-4,R*.23,1);
-  // curtain of marigolds
-  const gap=w<600?37:50,r=w<600?14:18,n=Math.ceil(w/gap/2);
-  for(let k=-n;k<=n;k++){const x=c+k*gap,d=Math.abs(x-c),far=d>half;
-    const len=far?h*(.4+.22*Math.min(1,(d-half)/(c-half+1)))-(k&1?r*3:0):h*(.075+.07*(d/half))+(k&1?r*1.6:0);
-    let g='';const m=Math.max(1,Math.floor(len/(r*1.75)));
-    for(let i=0;i<m;i++)g+=flower(0,i*r*1.75+4,r,(i+(k&1))%4===3?1:0);
-    const e=m*r*1.75;g+=leaf(0,e-4,r*1.9,65)+leaf(0,e-4,r*1.9,115)+flower(0,e+r*.2,r*.8,1);
-    o+=`<g transform="translate(${x} -6)"><g class="sway" style="animation-delay:${-(Math.abs(k)*.7)}s">${g}</g></g>`}
+const mala=()=>{const s=$('mala'),w=s.clientWidth,h=s.clientHeight;if(!w)return;s.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  const r=w<700?12:17,gap=r*2.5,n=Math.ceil(w/gap)+1;let o='';
+  for(let i=0;i<n;i++){const x=i*gap,m=Math.max(2,Math.floor(h*(.44+.3*Math.sin(i*1.1)*Math.cos(i*.37)+(i%2?.16:0))/(r*1.75)));
+    for(let j=0;j<m;j++)o+=flower(x.toFixed(1),(j*r*1.75).toFixed(1),r,i%2);
+    const e=m*r*1.75;o+=leaf(x,e-6,r*1.8,65,'#1f6a3b')+leaf(x,e-6,r*1.8,115,'#2f8450')}
   s.innerHTML=o};
-const heroRO=new ResizeObserver(hero);heroRO.observe($('art'));document.fonts?.ready.then(hero);
+const malaRO=new ResizeObserver(mala);malaRO.observe($('mala'));
 
-/* ---------- drawn stand-ins, used until real photos are listed in media.js ---------- */
-const box=(bg,b)=>`<svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="200" fill="${bg}"/>${b}</svg>`;
-const loop=(cx,cy,rx,ry,n,r,a0=0,a1=360)=>{let o='';for(let i=0;i<n;i++){const a=(a0+(a1-a0)*i/(a1-a0===360?n:n-1))*P/180;o+=flower(+(cx+rx*Math.cos(a)).toFixed(1),+(cy+ry*Math.sin(a)).toFixed(1),r,i%4===3?1:0)}return o};
-const cup=(x,y)=>`<ellipse cx="${x}" cy="${y+38}" rx="36" ry="8" fill="#e3d3c4"/><path d="M${x+22} ${y+8}c20-4 20 22-3 19" fill="none" stroke="#fffdf8" stroke-width="6"/><path d="M${x-25} ${y}h50q0 37-17 37h-16q-17 0-17-37Z" fill="#fffdf8"/><path d="M${x+7} ${y}h18q0 37-17 37h-6q9-14 5-37Z" fill="#eadccd"/><ellipse cx="${x}" cy="${y}" rx="25" ry="6" fill="#b5672c"/><path d="M${x-7} ${y-12}q-7-9 0-17t0-15M${x+8} ${y-12}q-7-9 0-17" stroke="#fffdf8" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>`;
-const sweet=(x,y,c='#fff6e2',d='#ecd9b4')=>`<circle cx="${x}" cy="${y}" r="15" fill="${d}"/><circle cx="${x-2}" cy="${y-2}" r="12.6" fill="${c}"/><circle cx="${x-6}" cy="${y-7}" r="3" fill="#fff"/>`;
-const ringArt=(x,y)=>`<circle cx="${x}" cy="${y}" r="33" fill="none" stroke="#c98500" stroke-width="10"/><circle cx="${x}" cy="${y}" r="35" fill="none" stroke="#ffd45e" stroke-width="4"/>`;
-const scenes={holud:[
- ['হলুদের প্রথম ছোঁয়া',box('#b3122a',`<ellipse cx="100" cy="163" rx="78" ry="13" fill="#7d0819"/>`+leaf(98,132,84,-150)+leaf(102,132,84,-32)+leaf(100,128,74,-118,'#2c7d49')+leaf(100,128,74,-62,'#2c7d49')+`<path d="M42 104Q72 56 100 66Q136 54 158 104Z" fill="#ffc42e"/><path d="M100 66Q136 54 158 104H112Q126 84 100 66Z" fill="#f0a312"/><path d="M34 102H166Q160 162 118 164H82Q40 162 34 102Z" fill="#c8622b"/><path d="M122 102H166Q160 162 118 164H104Q128 144 122 102Z" fill="#a44a1c"/><path d="M34 102H166L164 113H36Z" fill="#e58447"/><path d="M48 130q8-10 16 0t16 0 16 0 16 0 16 0 16 0" fill="none" stroke="#fffdf8" stroke-width="3"/>`+flower(34,160,15)+flower(170,157,18,1))],
- ['চারদিকে গাঁদা ফুল',box('#1f6a3b',leaf(100,100,95,-20,'#2f8450')+leaf(100,100,95,160,'#2f8450')+leaf(100,100,90,95,'#174f2c')+leaf(100,100,90,-85,'#174f2c')+flower(100,100,64)+flower(24,30,24,1)+flower(178,172,26,1))],
- ['সবার জন্য মিষ্টি',box('#f27a0a',`<ellipse cx="104" cy="116" rx="80" ry="66" fill="#c95c00"/><ellipse cx="100" cy="106" rx="80" ry="66" fill="#fffdf8"/><ellipse cx="100" cy="106" rx="64" ry="51" fill="#f3e4cd"/>`+sweet(72,88)+sweet(104,80,'#a5501f','#7c3711')+sweet(134,94)+sweet(62,120,'#a5501f','#7c3711')+sweet(96,112)+sweet(128,126,'#a5501f','#7c3711')+sweet(94,142))],
- ['মেহেদি রাঙা হাত',box('#7d0819',`<g fill="#d99a6c"><rect x="54" y="62" width="21" height="86" rx="10.5" transform="rotate(-9 64 140)"/><rect x="77" y="34" width="22" height="106" rx="11" transform="rotate(-3 88 140)"/><rect x="101" y="32" width="22" height="106" rx="11" transform="rotate(3 112 140)"/><rect x="124" y="50" width="20" height="92" rx="10" transform="rotate(10 134 140)"/><path d="M126 172Q150 150 166 112Q173 98 182 104Q190 110 184 124Q168 164 132 188Z"/><path d="M57 118H143Q150 160 130 182V210H72V182Q50 160 57 118Z"/></g><g fill="none" stroke="#6b1a0c" stroke-width="3"><circle cx="100" cy="146" r="22"/><path d="${scallop(14,8)}" transform="translate(100 146)" fill="#6b1a0c"/><path d="M80 192q5-7 10 0t10 0 10 0 10 0M76 202h50"/><path d="M52 84l18-3M53 92l18-3M78 58h20M78 66h20M103 57l20 1M103 65l20 1M133 74l18 3M131 82l18 3" stroke-linecap="round"/></g><g fill="#6b1a0c"><circle cx="57" cy="70" r="5"/><circle cx="86" cy="43" r="5.5"/><circle cx="116" cy="41" r="5.5"/><circle cx="147" cy="60" r="5"/></g>`)],
- ['হলুদের মঞ্চ',box('#a30f26',`<path d="M0 160H200V200H0Z" fill="#7d0819"/><path d="M38 160V92Q38 28 100 28T162 92V160Z" fill="#1f6a3b"/>`+loop(100,92,62,64,15,10,180,360)+[0,1,2,3].map(i=>flower(38,108+i*16,10,i&1)+flower(162,108+i*16,10,i&1)).join('')+`<rect x="58" y="112" width="84" height="38" rx="9" fill="#ffc42e"/><rect x="50" y="138" width="100" height="22" rx="6" fill="#f27a0a"/><rect x="56" y="160" width="9" height="13" fill="#5a3515"/><rect x="135" y="160" width="9" height="13" fill="#5a3515"/><circle cx="82" cy="130" r="11" fill="#a30f26"/><circle cx="118" cy="130" r="11" fill="#a30f26"/>`)]
-],akd:[
- ['কাবিননামায় সই',box('#1f6a3b',`<g transform="rotate(-7 100 100)"><path d="M46 34H162V184H46Z" fill="#174f2c"/><path d="M40 26H156V176H40Z" fill="#fffdf8"/><path d="M48 34H148V168H48Z" fill="none" stroke="#ffc42e" stroke-width="3"/><path d="${scallop(9,8)}" transform="translate(98 54)" fill="#a30f26"/><path d="M62 78H134M62 90H134M62 102H120M62 114H128" stroke="#d8c9b4" stroke-width="4" stroke-linecap="round"/><path d="M62 146q8-18 12-4t10-4 8 6 12-6" fill="none" stroke="#a30f26" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(112 140) rotate(-42)"><path d="M0 0L16-7H86V7H16Z" fill="#7d0819"/><path d="M0 0L16 0H86V7H16Z" fill="#4e040f"/><path d="M0 0L16-7V7Z" fill="#ffc42e"/><path d="M58-7h6V7h-6z" fill="#ffc42e"/></g>`+flower(178,182,20))],
- ['দুটি আংটি',box('#ffc42e',`<ellipse cx="102" cy="152" rx="66" ry="9" fill="#e59f0a"/>`+ringArt(78,112)+ringArt(122,112)+`<path d="M122 60l13 10-13 16-13-16z" fill="#fffdf8"/><path d="M122 60l13 10-13 16z" fill="#cfe6ea"/>`)],
- ['ফুলের মালা',box('#a30f26',loop(80,96,42,58,18,10)+loop(122,104,42,58,18,10)+flower(100,170,17,1))],
- ['খোরমা আর দোয়া',box('#f27a0a',`<ellipse cx="100" cy="164" rx="70" ry="11" fill="#c95c00"/>`+[[62,92,-20],[92,80,12],[124,86,-14],[146,98,24],[78,100,30],[108,98,-8]].map(([x,y,a])=>`<g transform="translate(${x} ${y}) rotate(${a})"><ellipse rx="22" ry="12" fill="#4b1c0c"/><ellipse cy="-3" rx="17" ry="7" fill="#7a3216"/><path d="M-10-5Q0-9 9-6" stroke="#c07a4c" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>`).join('')+`<path d="M32 102H168Q160 162 122 164H78Q40 162 32 102Z" fill="#fffdf8"/><path d="M124 102H168Q160 162 122 164H106Q130 142 124 102Z" fill="#eadccd"/><path d="M46 126q9-11 18 0t18 0 18 0 18 0 18 0 18 0" fill="none" stroke="#a30f26" stroke-width="3.5"/>`)],
- ['দুই পরিবারের চা',box('#a30f26',`<path d="M0 146H200V200H0Z" fill="#7d0819"/>`+cup(62,102)+cup(136,114))]
-]};
-const reelArt=c=>`<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="${c}"/>${[...Array(17)].map((_,i)=>flower(i*20,6+22*Math.sin((i%8)/8*P),12,i%4===3?1:0)).join('')}<circle cx="160" cy="102" r="36" fill="#fffdf8"/><path d="M149 82L180 102L149 122Z" fill="#a30f26"/></svg>`;
+{ // the rose arch from the ceremony
+  const C=[['#ead9cf','#f7ece4','#fffaf5','#f3e3d8','#e2cbbd'],['#e8926f','#f3ab88','#f9c5a5','#efa07c','#d97f5b'],['#d77a96','#e795ac','#f3b6c5','#e288a2','#c7627f']];
+  let g='',f='',seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  for(let i=0;i<=46;i++){const t=P+P*i/46,cx=360,ry=i<4||i>42?395:400;
+    const bx=cx+318*Math.cos(t),by=430+385*Math.sin(t);
+    for(let k=0;k<3;k++)g+=leaf((bx+rnd()*22-11).toFixed(1),(by+rnd()*22-11).toFixed(1),24+rnd()*22,rnd()*360,['#7d9b7a','#9db596','#5f8263'][k]);
+    const c=C[Math.floor(i/4)%3];
+    f+=rose((bx+(i%2?13:-11)).toFixed(1),(by+(i%3-1)*10).toFixed(1),15+rnd()*8,c,rnd()*72)}
+  $('roses').innerHTML=g+f}
 
-/* ---------- galleries ---------- */
-const A=window.album||{};let set=[],at=0;
-const line=m=>[m.caption,m.by&&'ছবি: '+m.by].filter(Boolean).join(' · ');
-document.querySelectorAll('.grid').forEach(g=>{const list=A[g.dataset.set]||[];
-  if(!list.length){g.innerHTML=scenes[g.dataset.set].map(([t,s])=>`<figure class="tile">${s}<figcaption>${t}</figcaption></figure>`).join('');
-    g.insertAdjacentHTML('afterend','<p class="soon">আপাতত আঁকা ছবি। আসল ছবিগুলো শিগগিরই আসছে।</p>');return}
-  const four=g.classList.contains('four'),n=list.length,c=four?0:n+3*Math.max(1,list.filter(p=>p.big).length),d=(4-c%4)%4+1,m=c%2+1;
-  g.innerHTML=list.map((p,i)=>`<button class="tile${p.big?' big':''}" data-i="${i}"${i&&i===n-1&&(d>1||m>1)?` style="--d:${d};--m:${m};min-height:100%"`:''} aria-label="ছবি ${bn(i+1)} বড় করে দেখুন${p.caption?': '+esc(p.caption):''}"><img src="${esc(p.thumb||p.src)}" alt="${esc(p.caption||'')}" loading="lazy"${p.pos?` style="object-position:${esc(p.pos)}"`:''}></button>`).join('');
-  g.addEventListener('click',e=>{const b=e.target.closest('button');if(b){set=list;show(+b.dataset.i);$('view').showModal()}})});
-const show=i=>{at=(i+set.length)%set.length;$('big').src=set[at].src;$('big').alt=set[at].caption||'';$('cap').textContent=line(set[at])||`${bn(set.length)}টির মধ্যে ${bn(at+1)} নম্বর ছবি`};
-$('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('shut').onclick=()=>$('view').close();
-$('view').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
+/* ---------- photos and videos together ---------- */
+const A=window.album,play='<i><svg viewBox="0 0 20 22" aria-hidden="true"><path d="M1 1L19 11L1 21Z" fill="currentColor"/></svg></i>';
+const shot=(m,i,c='',nat)=>`<button class="shot ${c}" data-i="${i}" aria-label="${m.film?'ভিডিও চালান':'ছবি বড় করুন'}: ${esc(m.caption)}"${nat?` style="aspect-ratio:${m.w}/${m.h}"`:''}><img src="${esc(m.thumb)}" alt="${esc(m.caption)}" loading="lazy"${m.pos?` style="object-position:${esc(m.pos)}"`:''}>${m.film?play:''}</button>`;
+const H=document.querySelector('[data-set=holud]'),K=document.querySelector('[data-set=akd]');
+H.innerHTML=A.holud.map((m,i)=>shot(m,i,m.size||'')).join('');
+const narrow=matchMedia('(max-width:700px)');
+const layAkd=()=>{let out='',run=[];const n=narrow.matches?2:3;
+  const flush=()=>{if(!run.length)return;const c=[...Array(n)].map(()=>({h:0,s:''}));
+    for(const [m,i] of run){const k=c.reduce((a,b)=>b.h<a.h-.05?b:a);k.s+=shot(m,i,'',1);k.h+=m.h/m.w+.1}
+    out+='<div class="cols">'+c.map(k=>`<div>${k.s}</div>`).join('')+'</div>';run=[]};
+  A.akd.forEach((m,i)=>{if(!m.size)return run.push([m,i]);flush();
+    if(m.size==='full')out+=`<div class="full">${shot(m,i,'',1)}</div>`;
+    else out+=(A.akd[i-1]?.size===m.size?'':'<div class="pair">')+shot(m,i)+(A.akd[i+1]?.size===m.size?'':'</div>')});
+  flush();K.innerHTML=out};
+layAkd();narrow.addEventListener('change',layAkd);
+
+let set=[],at=0;const V=$('film'),view=$('view'),loop=$('loop');
+const show=i=>{at=(i+set.length)%set.length;const m=set[at];V.pause();V.hidden=!m.film;$('big').hidden=!!m.film;
+  if(m.film){V.poster=m.thumb;V.src=m.film;V.play().catch(()=>{})}else{V.removeAttribute('src');$('big').src=m.src;$('big').alt=m.caption}
+  $('cap').textContent=`${m.caption} (${bn(at+1)}/${bn(set.length)})`};
+for(const [el,l] of [[H,A.holud],[K,A.akd]])el.addEventListener('click',e=>{const b=e.target.closest('.shot');if(b){set=l;view.showModal();show(+b.dataset.i)}});
+$('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('shut').onclick=()=>view.close();
+view.addEventListener('close',()=>{V.pause();V.removeAttribute('src');V.load()});
+view.addEventListener('keydown',e=>{if(e.target===V)return;if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
 let tx=0;$('big').addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
 $('big').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>45)show(at+(d<0?1:-1))});
 
-const films=A.films||[];
-$('reel').innerHTML=films.length?films.map(f=>`<figure${f.wide?' class="wide"':''}><div class="scr"><video src="${esc(f.src)}"${f.poster?` poster="${esc(f.poster)}"`:''} controls playsinline preload="none"></video></div><figcaption>${esc(f.caption||'')}</figcaption></figure>`).join('')
- :[['হলুদের ভিডিও','#f27a0a'],['আকদের ভিডিও','#1f6a3b']].map(([t,c])=>`<figure class="wide"><div class="scr">${reelArt(c)}</div><figcaption>${t}, শিগগিরই আসছে</figcaption></figure>`).join('');
-$('reel').addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true);
+/* ---------- hero loop ---------- */
+loop.poster=matchMedia('(max-aspect-ratio:4/5)').matches?'films/hero-tall.webp':'films/hero.webp';
+let want=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+const sync=()=>{want?loop.play().catch(()=>{}):loop.pause();$('still').textContent=want?'থামান':'চালান'};sync();
+$('still').onclick=()=>{want=!want;sync()};
+const loopIO=new IntersectionObserver(([e])=>{if(want)e.isIntersecting?loop.play().catch(()=>{}):loop.pause()});loopIO.observe(loop);
 }
 </script>
 </body>
