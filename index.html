@@ -12,6 +12,7 @@
 :root{color-scheme:light;--red:#a30f26;--gold:#ffc42e;--wine:#43060f;--ivory:#fbf5ef;--rose:#9a5562;--plum:#54303a;--blush:#f1d9d6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
+figure{margin:0}figcaption{line-height:1.4}
 body{margin:0;background:var(--wine);color:var(--wine);font:17px/1.6 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
 h1,h2,p{margin:0;font-weight:400}
 button{font:inherit;color:inherit}
@@ -59,7 +60,9 @@ button{font:inherit;color:inherit}
 .hh p{font-weight:500;font-size:19px;max-width:17em;padding-bottom:.9em}
 #mos{container-type:inline-size;border-block:10px solid var(--red)}
 #mos>div{--g:6px;--n:4;display:grid;gap:var(--g);background:var(--red);grid-template-columns:repeat(var(--n),minmax(0,1fr));grid-auto-rows:calc((100cqw - (var(--n) - 1)*var(--g))/var(--n));grid-auto-flow:dense}
-#mos .shot{height:100%}
+#mos figure{display:flex;flex-direction:column}#mos .shot{flex:1;min-height:0}
+#mos img{position:absolute;inset:0}
+#mos figcaption{color:#fff3d0;font-size:clamp(14px,1.5vw,17px);font-weight:500;padding:7px 10px 8px}
 #mos .big{grid-area:span 2/span 2}#mos .wide{grid-column:span 2}#mos .tall{grid-row:span 2}
 #mos i{background:var(--gold);color:var(--red)}
 @media(max-width:700px){#mos>div{--n:2;--g:4px}}
@@ -80,11 +83,14 @@ button{font:inherit;color:inherit}
 #akd .room{max-width:1080px;margin:auto;padding:0 max(5vw,18px)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,5vw,72px);max-width:820px;margin:clamp(36px,6vw,72px) auto}
 .pair .shot{aspect-ratio:3/4.3;border-radius:999px 999px 0 0;box-shadow:0 0 0 clamp(4px,.8vw,9px) var(--ivory),0 0 0 clamp(5px,.95vw,10.5px) #d9a9a6}
-.full{margin:clamp(36px,6vw,72px) 0}
-.full .shot,.cols .shot{border-radius:14px}
-.cols{display:flex;gap:clamp(12px,3vw,36px)}.cols div{flex:1;display:grid;gap:clamp(12px,3vw,36px);align-content:start}
+.full,.row{margin:clamp(36px,6vw,72px) 0}
+.row{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(20px,3vw,32px) clamp(14px,2.4vw,28px)}
+.row.two{max-width:720px;margin-inline:auto}
+.full .shot,.row .shot{border-radius:14px}.row .shot{aspect-ratio:3/4}
+#akd figcaption{text-align:center;font-size:clamp(15px,1.7vw,18px);padding-top:14px;color:var(--rose)}
 #akd i{background:var(--ivory);color:var(--rose)}
 #akd .shot:focus-visible{outline-color:var(--rose);outline-offset:3px;box-shadow:none}
+@media(max-width:700px){.row{--n:2!important}}
 #dua{text-align:center;padding:clamp(40px,7vw,90px) 18px 0;max-width:980px;margin:auto;text-wrap:balance}
 #dua .ar{font:400 clamp(28px,4.6vw,46px)/1.9 Amiri,serif;color:var(--rose)}
 #dua a{display:inline-block;margin-top:22px;padding:10px;color:var(--rose)}
@@ -147,19 +153,12 @@ const malaRO=new ResizeObserver(mala);malaRO.observe($('mala'));
 
 /* ---------- photos and videos together ---------- */
 const A=window.album,play='<i><svg viewBox="0 0 20 22" aria-hidden="true"><path d="M1 1L19 11L1 21Z" fill="currentColor"/></svg></i>';
-const shot=(m,i,c='',nat)=>`<button class="shot ${c}" data-i="${i}" aria-label="${m.film?'ভিডিও চালান':'ছবি বড় করুন'}: ${esc(m.caption)}"${nat?` style="aspect-ratio:${m.w}/${m.h}"`:''}><img src="${esc(m.thumb)}" alt="${esc(m.caption)}" loading="lazy"${m.pos?` style="object-position:${esc(m.pos)}"`:''}>${m.film?play:''}</button>`;
+const shot=(m,i,c='',nat)=>`<figure class="${c}"><button class="shot" data-i="${i}" aria-label="${m.film?'ভিডিও চালান':'ছবি বড় করুন'}: ${esc(m.caption)}"${nat?` style="aspect-ratio:${m.w}/${m.h}"`:''}><img src="${esc(m.thumb)}" alt="" loading="lazy"${m.pos?` style="object-position:${esc(m.pos)}"`:''}>${m.film?play:''}</button><figcaption>${esc(m.caption)}</figcaption></figure>`;
 const H=document.querySelector('[data-set=holud]'),K=document.querySelector('[data-set=akd]');
 H.innerHTML=A.holud.map((m,i)=>shot(m,i,m.size||'')).join('');
-const narrow=matchMedia('(max-width:700px)');
-const layAkd=()=>{let out='',run=[];const n=narrow.matches?2:3;
-  const flush=()=>{if(!run.length)return;const c=[...Array(n)].map(()=>({h:0,s:''}));
-    for(const [m,i] of run){const k=c.reduce((a,b)=>b.h<a.h-.05?b:a);k.s+=shot(m,i,'',1);k.h+=m.h/m.w+.1}
-    out+='<div class="cols">'+c.map(k=>`<div>${k.s}</div>`).join('')+'</div>';run=[]};
-  A.akd.forEach((m,i)=>{if(!m.size)return run.push([m,i]);flush();
-    if(m.size==='full')out+=`<div class="full">${shot(m,i,'',1)}</div>`;
-    else out+=(A.akd[i-1]?.size===m.size?'':'<div class="pair">')+shot(m,i)+(A.akd[i+1]?.size===m.size?'':'</div>')});
-  flush();K.innerHTML=out};
-layAkd();narrow.addEventListener('change',layAkd);
+// akd: neighbours of the same kind share a line: arches in a pair, full widths alone, the rest in a row
+const lines=[];A.akd.forEach((m,i)=>{const t=m.size||'row',l=lines.at(-1);l&&l.t===t&&t!=='full'?l.a.push([m,i]):lines.push({t,a:[[m,i]]})});
+K.innerHTML=lines.map(l=>`<div class="${l.t==='arch'?'pair':l.t}${l.a.length===2?' two':''}" style="--n:${l.a.length}">${l.a.map(([m,i])=>shot(m,i,'',l.t==='full')).join('')}</div>`).join('');
 
 let set=[],at=0;const V=$('film'),view=$('view'),loop=$('loop');
 const show=i=>{at=(i+set.length)%set.length;const m=set[at];V.pause();V.hidden=!m.film;$('big').hidden=!!m.film;
